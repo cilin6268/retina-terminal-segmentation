@@ -101,4 +101,4 @@ Soto, F., Lin, C.-I., Jo, A., Chou, S.-Y., Harding, E. G., Ruzycki, P. A.,
 Seabold, G. K., Petralia, R. S. & Kerschensteiner, D.
 Molecular mechanism establishing the OFF pathway in vision.
 *Nature Communications* **16**, 3708 (2025).
-https://doi.org/10.1038/s41467-025-59046-0 
+https://doi.org/10.1038/s41467-025-59046-0 — I am the second author.
