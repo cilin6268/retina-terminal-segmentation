@@ -89,10 +89,16 @@ compare(movie, result)
 
 Requires numpy, scipy, and matplotlib for the figure.
 
-## Reference
+## Provenance
 
-Soto, F., **Lin, C.-I.**, Jo, A., Chou, S.-Y., Harding, E. G., Ruzycki, P. A.,
+The pipeline in this repository is my own, written to quantify bipolar cell
+axon terminals in two-photon glutamate recordings. `Chirp_script_functionalsegment.m`
+is the original MATLAB implementation; `functional_segmentation.py` is a port
+of it. The example recording is one scan field from the study below, shared
+with the lab's permission.
+
+Soto, F., Lin, C.-I., Jo, A., Chou, S.-Y., Harding, E. G., Ruzycki, P. A.,
 Seabold, G. K., Petralia, R. S. & Kerschensteiner, D.
 Molecular mechanism establishing the OFF pathway in vision.
 *Nature Communications* **16**, 3708 (2025).
-https://doi.org/10.1038/s41467-025-59046-0
+https://doi.org/10.1038/s41467-025-59046-0 
